@@ -1,8 +1,8 @@
 * [[principes|Principes]]
 
-* [[rôles|Rôles]]
-
 * [[tâches|Tâches]]
+
+* [[rôles|Rôles]]
 
 * [[utilisation|Utilisation]]
 
